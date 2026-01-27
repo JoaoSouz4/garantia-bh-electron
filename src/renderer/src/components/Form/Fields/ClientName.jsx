@@ -8,7 +8,7 @@ export function ClientName(){
 
     return (
         <Input.Root>
-            <Input.Label label={"Nome do cliente"} icon = {FaUserLarge}/>
+            <Input.Label label={"Nome completo do cliente"} icon = {FaUserLarge}/>
             <Input.Wrapper>
                     <Input.Content error={errors.name}>
                         <Input.Field 

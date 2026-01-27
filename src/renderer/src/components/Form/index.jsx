@@ -14,6 +14,9 @@ import { useModal } from "../../hooks/useModal";
 import { MdEditDocument } from "react-icons/md";
 
 import { Modal } from "../Modal";
+import { TechnicalReport } from "./Fields/technicalReport";
+import { DeviceBrand } from "./Fields/deviceBrand";
+import { ClientCpf } from "./Fields/clientCpf";
 export function Form(){
 
     const { handleSubmit, reset} = useFormContext();
@@ -21,7 +24,7 @@ export function Form(){
     const { setIsOpen } = useModal();
 
     const onSubmit = async (data) => {
-
+        console.log('Dados', data)
         setIsLoading(true);
         const osData = data;
         osData.isGuaranted = osData.isGuaranted === "true";
@@ -59,11 +62,14 @@ export function Form(){
                 {/* Quero que aqui o scroll seja aplicado */}
                 <div className =  'flex-1 overflow-y-scroll bg-white p-6 shadow-md'>
                     <ClientName />
+                    <ClientCpf />
                     <div className = 'flex justify-between gap-4'>
+                        <DeviceBrand />
                         <ClientDevice />
                         <DateIssue />
                     </div>
                     <ClientReport />
+                    <TechnicalReport />
                     <IsGuaranted />
                     <Services />
                     <TotalValue />

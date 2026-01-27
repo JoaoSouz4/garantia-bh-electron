@@ -12,7 +12,7 @@ function App() {
       payments: [{ mode: "", value: ""}],
       isGuaranted: true
       },
-      mode: "onSubmit",
+      mode: "onBlur",
     }
   );
 

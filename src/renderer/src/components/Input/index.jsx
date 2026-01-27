@@ -5,6 +5,7 @@ import { InputLabel } from "./label";
 import { InputRoot } from "./root";
 import { InputWrapper } from "./wrapper";
 import { InputTextArea } from './textArea';
+import { InputRow } from "./row";
 
 export const Input = {
     Root: InputRoot,
@@ -14,4 +15,5 @@ export const Input = {
     Field: InputField,
     Error: InputError,
     TextArea: InputTextArea,
+    Row: InputRow,
 }
